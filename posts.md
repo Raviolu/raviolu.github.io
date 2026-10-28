@@ -1,8 +1,8 @@
 # Weclome to my notes! 
 date: 2026-10-28
-tags: welcom
+tags: welcome
 
-I've never blogged before, so I'm really new to writing regularly. I plan to aadd to this section whenver I read or find anything interesting to talk about.
+I've never blogged before, so I'm really new to writing regularly. I plan to add to this section whenever I read or find anything interesting to talk about.
 
 Updates will probably be irregular but I hope they're interesting!
 

@@ -38,10 +38,10 @@ window.SITE = {
       text: "Giving feedback on work from 700+ students in Human Contexts and Ethics of Data, auditing junior readers and holding weekly office hours." },
     { kicker: "Learning", title: "Tableau data pipelines",
       text: "Working out how data gets prepared and refreshed before it reaches a dashboard." },
-    { kicker: "Reading", title: "[Paper title]", href: "https://www.nature.com/articles/s41592-026-03274-9",
-      text: "An AI paper in Nature Methods I keep coming back to. [One line on why.]" },
-    { kicker: "Building", title: "[What you're making this month]",
-      text: "One or two sentences: the question, the data, the tools." }
+    { kicker: "Reading", title: "CauTrigger: deciphering biological system state transitions by hierarchical causal decomposition", href: "https://www.nature.com/articles/s41592-026-03274-9",
+      text: "A recent paper on a hierchical deep latent variable model that predicts perturbation outcomes across multiple regulatory layers" },
+    { kicker: "Building", title: "Something ??",
+      text: "Thinking of a project right now, but it will be really cool once I start building (I promise)" }
   ],
 
   /* ---- Off the clock ---- */
@@ -51,9 +51,9 @@ window.SITE = {
     /*{ kicker: "Also playing", title: "[Another game]",
       text: "[One line: what it is and why it's in the rotation.]" },*/
     { kicker: "Learning", title: "Mandarin",
-      text: "Took a class on a whim, been having a great time." },
+      text: "Took a class on a whim, been having a great time. My roomate says my pronounciation needs a lot of work, though." },
     { kicker: "Away from the screen", title: "Hand tutting",
-      text: "Far harder than I thought it would be, but really fun!" }
+      text: "Far harder than I thought it would be, but really fun! I've incorporated daily stretches into my morning routine" }
   ],
 
   /* ---- Features (projects). Newest first. The "No." numbers are filled in for you. ---- */
