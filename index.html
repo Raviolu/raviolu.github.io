@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>JJ | Data Science Portfolio</title>
+<meta name="description" content="Data science portfolio: computational biology and machine learning projects.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Roboto+Condensed:wght@400;700&family=Noto+Sans+SC:wght@500;700&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+  <header class="topbar">
+    <span class="issue" id="issue"></span>
+    <nav aria-label="Sections">
+      <a href="#projects">Features</a>
+      <a href="#notes">Notes</a>
+      <a href="#play">Off the clock</a>
+      <a href="#background">Credits</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <div class="front">
+    <div class="cover" id="cover"></div>
+    <div class="note">
+      <div class="kicker">Editor's note</div>
+      <h1 id="greeting"></h1>
+      <p class="lede" id="intro"></p>
+      <div class="seeking" id="seeking"></div>
+      <div class="links" id="links"></div>
+    </div>
+  </div>
+
+  <section id="now">
+    <div class="sec-head">
+      <h2>On my desk right now<span class="zh-title" lang="zh-Hans">现在</span></h2>
+      <span class="sub" id="nowUpdated"></span>
+    </div>
+    <div class="contents" id="nowCards"></div>
+  </section>
+
+  <section id="projects">
+    <div class="sec-head">
+      <h2>Features</h2>
+      <div class="filters" id="filters" role="group" aria-label="Filter projects"></div>
+    </div>
+    <div class="notice" id="draftNotice"></div>
+    <div class="projects" id="projectList"></div>
+  </section>
+
+  <section id="notes">
+    <div class="sec-head">
+      <h2>Notes<span class="zh-title" lang="zh-Hans">笔记</span></h2>
+    </div>
+    <div class="posts" id="postList"></div>
+  </section>
+
+  <section id="play">
+    <div class="sec-head">
+      <h2>Off the clock<span class="zh-title" lang="zh-Hans">休闲</span></h2>
+    </div>
+    <div class="contents" id="funCards"></div>
+  </section>
+
+  <section id="background">
+    <div class="sec-head"><h2>Credits</h2></div>
+    <div class="bg-grid">
+      <div class="credits" id="credits"></div>
+      <div class="side" id="side"></div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="sec-head"><h2>Write to me</h2></div>
+    <p id="contactText"></p>
+  </section>
+
+  <footer><span id="footerLeft"></span><span id="footerRight"></span></footer>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/marked/4.3.0/marked.min.js"></script>
+<script src="content.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
