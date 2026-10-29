@@ -16,7 +16,7 @@ window.SITE = {
   issueSeason: "Fall 2026",
   coverLine: "我喜欢斯里兰卡椰奶饭。",            // small line in the white label on the cover
   coverHeadline: "from sequencing runs to loss curves",
-  coverInside: "Inside: Lake Mendota · an ANI-1 replica · LLM arena data",
+  coverInside: "Inside: Lake Mendota · an ANI-1 replica · other stuff",
   photo: { src: "img/photo.jpg", alt: "JJ laughing at the camera in a black shirt with white earbuds" },
 
   /* ---- Editor's note (top right) ---- */
@@ -51,7 +51,7 @@ window.SITE = {
     /*{ kicker: "Also playing", title: "[Another game]",
       text: "[One line: what it is and why it's in the rotation.]" },*/
     { kicker: "Learning", title: "Mandarin",
-      text: "Took a class on a whim, been having a great time. My roomate says my pronounciation needs a lot of work, though." },
+      text: "Took a class on a whim, been having a great time. My roommate says my pronounciation needs a lot of work, though." },
     { kicker: "Away from the screen", title: "Hand tutting",
       text: "Far harder than I thought it would be, but really fun! I've incorporated daily stretches into my morning routine" }
   ],
