@@ -13,7 +13,7 @@ window.SITE = {
   /* ---- Cover ---- */
   masthead: "NOTEBOOK",
   issueNumber: "01",
-  issueSeason: "Fall 2026",
+  issueSeason: "Winter 2026-27",
   coverLine: "我喜欢斯里兰卡椰奶饭。",            // small line in the white label on the cover
   coverHeadline: "from sequencing runs to loss curves",
   coverInside: "Inside: Lake Mendota · an ANI-1 replica · other stuff",
@@ -21,7 +21,7 @@ window.SITE = {
 
   /* ---- Editor's note (top right) ---- */
   name: "JJ",
-  greeting: "Hi, I'm JJ",
+  greeting: "Hi, I'm Jehan",
   intro: "I'm a data science junior at UC Berkeley who likes turning messy biological and molecular data into pipelines and models I can explain. Last year I worked on metagenomics at Lawrence Berkeley National Lab. These days I'm mostly training neural nets and reading other people's code.",
   seeking: "Looking for summer 2027 data science internships",
   links: [
@@ -47,13 +47,13 @@ window.SITE = {
   /* ---- Off the clock ---- */
   fun: [
     { kicker: "Playing", title: "Deadlock",
-      text: "Shameless Silver main. Any tips welcome" },
+      text: "Shameless Billy player. Currently stuck in Acolyte" },
     /*{ kicker: "Also playing", title: "[Another game]",
       text: "[One line: what it is and why it's in the rotation.]" },*/
     { kicker: "Learning", title: "Mandarin",
       text: "Took a class on a whim, been having a great time. My roommate says my pronunciation needs a lot of work, though." },
-    { kicker: "Away from the screen", title: "Hand tutting",
-      text: "Far harder than I thought it would be, but really fun! I've incorporated daily stretches into my morning routine" }
+    { kicker: "Away from the screen", title: "Weight Lifting",
+      text: "Been trying to get back into the gym. Starting back has been hard but still overall rewarding." }
   ],
 
   /* ---- Features (projects). Newest first. The "No." numbers are filled in for you. ---- */
